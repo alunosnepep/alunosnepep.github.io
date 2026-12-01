@@ -3099,7 +3099,9 @@ textarea.form-control-lg {
 }
 
 .btn-outline-dark {
-  --bs-btn-color: #212529;
+  color: #000000;
+  font-size: 50px;
+  --bs-btn-color: #000000;
   --bs-btn-border-color: #212529;
   --bs-btn-hover-color: #fff;
   --bs-btn-hover-bg: #212529;
